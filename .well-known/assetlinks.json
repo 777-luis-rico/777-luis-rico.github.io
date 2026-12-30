@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.app_777_luis_rico.twa",
+        "sha256_cert_fingerprints": ["AC:B1:8F:8C:F5:A7:8F:C3:0D:B0:79:45:55:67:E4:1D:9D:7D:D3:B6:4F:ED:F3:27:12:83:67:76:07:19:E5:DF"]
+      }
+    }]
